@@ -1,0 +1,28 @@
+
+========== Payload Analysis Report ==========
+
+Original Payload:
+Helloworld
+
+Encoding Method:
+Base64 + Reverse Text
+
+Modified Payload:
+==AZsJ3b39GbsVGS
+
+Decoded Payload:
+Helloworld
+
+Detection Before Encoding:
+False
+
+Detection After Encoding:
+False
+
+Analysis:
+- Encoding Method Used: Base64 + Reverse Text
+- Original detected: False
+- Modified detected: False
+- Decoded payload matches original: True
+
+=============================================
